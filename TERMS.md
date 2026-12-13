@@ -8,4 +8,4 @@ Effective date: 2026-12-13
 4. **Acceptable use.** Do not try to bypass the limits, overload the service, or use it to access content you are not allowed to access.
 5. **Liability.** To the extent permitted by law, the publisher is not liable for any loss arising from use of the service.
 6. **Privacy.** See the privacy policy published with the plugin.
-7. **Contact.** Questions and reports: the Issues page of the plugin's GitHub repository (the plugin homepage).
+7. **Contact.** Questions and reports: the Issues page of the plugin's GitHub repository.
