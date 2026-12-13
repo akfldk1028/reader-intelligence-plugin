@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "reader-intelligence"
+  },
+  "description": "Read-only analysis of public GitHub repositories at a fixed commit: directory structure, symbols and references. Target code is never executed.",
+  "homepage": "https://github.com/akfldk1028/reader-intelligence-plugin",
+  "license": "MIT",
+  "name": "reader",
+  "privacyPolicyUrl": "https://github.com/akfldk1028/reader-intelligence-plugin/blob/main/PRIVACY.md",
+  "version": "1.0.0"
+}

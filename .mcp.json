@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reader": {
+      "type": "http",
+      "url": "https://reader-demo.onrender.com/mcp"
+    }
+  }
+}
