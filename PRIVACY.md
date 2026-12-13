@@ -15,7 +15,7 @@ Reader Intelligence is a read-only tool. It analyses public GitHub repositories 
 - **Hosting logs:** the hosting provider (Render) keeps its own platform request logs under its privacy policy. The service itself logs errors only; an error message may name the repository, commit or symbol that was requested.
 
 ## Third parties
-- The service downloads the requested public repository archive from GitHub (codeload.github.com). Your IP address is not forwarded to GitHub.
+- The service downloads the requested public repository archive from GitHub's source archive download service. Your IP address is not forwarded to GitHub.
 - Hosting: Render (application), Neon (database). They process data only to run the service.
 - No advertising, analytics or tracking is used. Data is not sold.
 

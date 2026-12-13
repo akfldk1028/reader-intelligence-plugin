@@ -7,5 +7,5 @@ Effective date: 2026-12-13
 3. **No warranty.** The service is provided "as is", without warranty of any kind. Results may be incomplete or wrong; check them before relying on them. The service may change, pause or stop at any time.
 4. **Acceptable use.** Do not try to bypass the limits, overload the service, or use it to access content you are not allowed to access.
 5. **Liability.** To the extent permitted by law, the publisher is not liable for any loss arising from use of the service.
-6. **Privacy.** See [PRIVACY.md](PRIVACY.md).
-7. **Contact.** Questions and reports: https://github.com/akfldk1028/reader-intelligence-plugin/issues
+6. **Privacy.** See the privacy policy published with the plugin.
+7. **Contact.** Questions and reports: the Issues page of the plugin's GitHub repository (the plugin homepage).
