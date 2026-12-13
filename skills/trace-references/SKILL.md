@@ -9,4 +9,4 @@ Where one exported or top-level name of one file is imported and used in a publi
 
 Use when: the user asks where a symbol or file is referenced inside a public GitHub repository at a given commit
 
-Call the `trace-references` tool of the `reader` MCP server. Do not guess arguments; ask the user for missing ones.
+Call the `trace-references` tool of the `reader-intelligence` MCP server. Do not guess arguments; ask the user for missing ones.

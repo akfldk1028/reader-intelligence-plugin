@@ -9,4 +9,4 @@ Declarations (function, class, variable, class members) and exports of the JS/MJ
 
 Use when: the user asks which functions, classes or exports a public GitHub repository declares at a given commit
 
-Call the `extract-symbols` tool of the `reader` MCP server. Do not guess arguments; ask the user for missing ones.
+Call the `extract-symbols` tool of the `reader-intelligence` MCP server. Do not guess arguments; ask the user for missing ones.
