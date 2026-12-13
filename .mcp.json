@@ -2,7 +2,7 @@
   "mcpServers": {
     "reader-intelligence": {
       "type": "http",
-      "url": "https://reader-demo.onrender.com/mcp"
+      "url": "https://reader-intelligence.onrender.com/mcp"
     }
   }
 }

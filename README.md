@@ -2,7 +2,7 @@
 
 Read-only analysis of public GitHub repositories at a fixed commit: directory structure, symbols and references. Target code is never executed.
 
-This plugin connects Claude to the Reader Intelligence remote MCP server at https://reader-demo.onrender.com/mcp and adds one skill per tool that tells Claude when to call it.
+This plugin connects Claude to the Reader Intelligence remote MCP server at https://reader-intelligence.onrender.com/mcp and adds one skill per tool that tells Claude when to call it.
 Every request goes only to that server over HTTPS. The plugin runs no local code, installs no packages and reads nothing from your machine.
 
 ## Tools
